@@ -1,0 +1,216 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.fonts{
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  }
+
+   /* shared styles */
+      .shared-style, .banner-section{
+        max-width: 1440px;
+        margin: 0 auto;
+      }
+
+    
+     /* navbar styles */
+   .navbar, .menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    gap: 30px;
+  }
+   .navbar h2{
+    font-size: 1.5rem;
+    font-weight: 700;
+    color:  rgba(58, 58, 58, 1) ;
+  }
+
+   .menu li{
+    list-style: none;
+    gap: 30px;
+   }
+   
+   .menu li a {
+    text-decoration: none;
+    color:rgba(58, 58, 58, 1);
+  }
+
+  .menu li img{
+    display: flex;
+    align-items: center;
+    filter: brightness(0.5) contrast(2);
+    cursor: pointer;
+  }
+
+      /* banner section styles */
+   
+  
+   .banner-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    gap: 130px ;
+   }   
+
+   .banner-text h1{
+    font-size: 3rem;
+    font-weight: 700;
+    color: rgba(58, 58, 58, 1);
+    margin-bottom: 16px;
+   }
+
+   .banner-text p{
+    font-size: 1rem;
+    font-weight: 600;
+    color: rgba(58, 58, 58, 0.74);
+    margin-bottom: 16px;
+   }
+
+   .banner-btn{
+    font-size: .9rem;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 1);
+    background-color:  rgba(224, 44, 109, 1);
+    border: none;
+    border-radius: 40px;
+    padding: 10px 24px;
+    cursor: pointer;
+   }
+
+   .banner-image{
+    width: 450px;
+    height: 450px;
+    background-image: url(./images/Circle\ design.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin-right: 60px;
+   }
+
+   .banner-image img{
+    width: 100%;
+    height: auto;
+    margin-right: 30px;
+    margin-left: 30px;
+    margin-top: 8px;
+  }
+
+    /* sponsors section styles */
+
+  .sponsors{
+    background-color: white;
+    width: 85%;
+    border:none;
+    padding: 35px 50px;
+    margin: 0 auto;
+   
+  }
+
+  .sponsor-list {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    max-width: 1150px;
+    margin-top: 20px;
+  }
+   
+  .sponsor-list img{
+    height: 30px;
+    width: auto;
+   
+  }
+
+  /* products collection style */
+
+.collection-container{
+  display: flex;
+  flex-direction: column;
+  max-width: 1100px;
+  margin: 120px auto;
+}
+ 
+
+.collection-heading{
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: rgba(58, 58, 58, 1);
+  text-align: center;
+  margin-bottom: 40px;
+}
+  
+.products-collection{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+}
+
+.product-card{
+  width: 330px;
+  height: 470px;
+  padding: 15px;
+  background-color: rgba(255, 255, 255, 1);
+  border-radius: 8px;
+  box-shadow:  0px 0px 40px 0px rgba(0, 0, 0, 0.15);
+}
+
+.product-img{
+  width: 100%;
+  border-radius: 5px;
+}
+
+.product-tile{
+  font-size: 1.5rem;
+  font-weight: 200;
+  color: #333;
+}
+
+.product-price{
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.87);
+  margin: 8px 0;
+  columns: #444;
+}
+
+.rating{
+  margin-bottom: 5px;
+  gap: 3px;
+}
+
+.stars{
+  color: #ff9800;
+}
+.star-rating{
+  color:  rgba(94, 99, 102, 1);
+}
+
+.product-details{
+  font-size: .8rem;
+  color:  rgba(94, 99, 102, 1);
+}
+
+.more-option{
+ display: flex;
+ justify-content: flex-end;
+ align-items: flex-end;
+ margin-top: 50px;
+}
+.more-option a{
+  text-decoration: none;
+  color: rgba(224, 44, 109, 0.87);
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+
